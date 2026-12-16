@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv-cache/
+
+# 抓取产物与临时样本
+*.csv
+*_raw.html
+*.log
